@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Family under a roof", drawn on a 90x90 grid and shrunk to stay inside the round mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:translateX="17.1" android:translateY="18.33">
+        <path android:strokeColor="#ffc857" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M16,40L45,18l29,22" />
+        <path android:fillColor="#ffffff" android:pathData="M24,46a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z M20,72V63a10,9 0 0 1 20,0v9z M54,46a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z M50,72V63a10,9 0 0 1 20,0v9z" />
+        <path android:fillColor="#ffc857" android:pathData="M40.5,56a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0z M39,72v-4a6,6 0 0 1 12,0v4z" />
+    </group>
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Семейный помощник</string>
+    <string name="unlock">Открыть</string>
+    <string name="wipe">Удалить всё</string>
+    <string name="wipe_confirm">Удалить все данные на этом телефоне? Отменить нельзя. Уже добавленные в календарь события останутся там.</string>
+    <string name="unreadable">Сохранённые данные не читаются. Удалить их и начать заново?</string>
+</resources>

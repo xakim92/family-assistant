@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Family Assistant</string>
+    <string name="unlock">Unlock</string>
+    <string name="wipe">Delete everything</string>
+    <string name="wipe_confirm">Delete all data on this phone? This cannot be undone. Events already added to the calendar stay there.</string>
+    <string name="unreadable">The saved data cannot be read. Delete it and start over?</string>
+</resources>
